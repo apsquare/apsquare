@@ -1,40 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="92" viewBox="0 0 820 92" role="img" aria-label="React front ends that stay maintainable; pipelines that turn raw data into answers; deploys that run themselves">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="108" viewBox="0 0 820 108" role="img" aria-label="React front ends that stay maintainable; pipelines that turn raw data into answers; deploys that run themselves">
   <defs>
-    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#E2B26E" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#E2B26E" stop-opacity="0.85"/>
-      <stop offset="1" stop-color="#E2B26E" stop-opacity="0"/>
+    <linearGradient id="wall" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#312B14"/>
+      <stop offset="1" stop-color="#171408"/>
     </linearGradient>
+
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.80" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+
+    <linearGradient id="shaft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFE0A8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFE0A8" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#FFE0A8" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="glowSoft" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+
+    <clipPath id="frame"><rect width="820" height="108" rx="18"/></clipPath>
+
+    <mask id="m0">
+      <rect x="40" y="0" width="0" height="108" fill="url(#edge)">
+        <animate attributeName="width" dur="18s" repeatCount="indefinite"
+          values="0;880;880;0;0" keyTimes="0;0.083;0.278;0.322;1"
+          calcMode="spline" keySplines="0.35 0 0.15 1;0 0 1 1;0.6 0 0.3 1;0 0 1 1"/>
+      </rect>
+    </mask>
+    <mask id="m1">
+      <rect x="40" y="0" width="0" height="108" fill="url(#edge)">
+        <animate attributeName="width" dur="18s" repeatCount="indefinite"
+          values="0;0;880;880;0;0" keyTimes="0;0.333;0.416;0.611;0.655;1"
+          calcMode="spline" keySplines="0 0 1 1;0.35 0 0.15 1;0 0 1 1;0.6 0 0.3 1;0 0 1 1"/>
+      </rect>
+    </mask>
+    <mask id="m2">
+      <rect x="40" y="0" width="0" height="108" fill="url(#edge)">
+        <animate attributeName="width" dur="18s" repeatCount="indefinite"
+          values="0;0;880;880;0;0" keyTimes="0;0.666;0.749;0.944;0.988;1"
+          calcMode="spline" keySplines="0 0 1 1;0.35 0 0.15 1;0 0 1 1;0.6 0 0.3 1;0 0 1 1"/>
+      </rect>
+    </mask>
   </defs>
+
   <style>
-    .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 20px; fill: #C3CCD6; }
-    .a { fill: #E2B26E; }
+    .t { font-family: "Segoe UI", Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+         font-size: 21px; letter-spacing: 0.2px; fill: #F7EEDA; }
   </style>
 
-  <rect width="820" height="92" rx="14" fill="#0D1218"/>
-  <rect x="0.5" y="0.5" width="819" height="91" rx="13.5" fill="none" stroke="#1B232C"/>
+  <g clip-path="url(#frame)">
+    <rect width="820" height="108" fill="url(#wall)"/>
 
-  <g opacity="0">
-    <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.0278;0.3333;0.3611;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/>
-    <animateTransform attributeName="transform" type="translate" dur="18s" repeatCount="indefinite" values="0 8;0 0;0 0;0 -8;0 -8" keyTimes="0;0.0278;0.3333;0.3611;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/>
-    <text class="t" x="410" y="49" text-anchor="middle">React front ends that stay <tspan class="a">maintainable</tspan></text>
+    <g filter="url(#glowSoft)" fill="#F0C98A" opacity="0.13">
+      <ellipse cx="170" cy="16" rx="130" ry="26"/>
+      <ellipse cx="660" cy="104" rx="170" ry="30"/>
+      <animateTransform attributeName="transform" type="translate" dur="28s"
+        repeatCount="indefinite" values="0 0;30 -6;0 0" calcMode="spline"
+        keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    </g>
+
+    <g mask="url(#m0)"><text class="t" x="46" y="62">React front ends that stay maintainable</text></g>
+    <g mask="url(#m1)"><text class="t" x="46" y="62">pipelines that turn raw data into answers</text></g>
+    <g mask="url(#m2)"><text class="t" x="46" y="62">deploys that run themselves</text></g>
+
+    <rect x="-300" y="0" width="300" height="108" fill="url(#shaft)">
+      <animate attributeName="x" dur="18s" repeatCount="indefinite"
+        values="-300;820;-300;820;-300;820" keyTimes="0;0.111;0.333;0.444;0.666;0.777"/>
+    </rect>
+
+    <rect x="46" y="84" width="728" height="1" fill="#7A6530" opacity="0.6"/>
+    <rect x="46" y="83.5" width="96" height="2" rx="1" fill="#F0C98A" opacity="0.85">
+      <animate attributeName="x" dur="18s" repeatCount="indefinite"
+        values="46;678;46;678;46;678;46" keyTimes="0;0.166;0.333;0.5;0.666;0.833;1"
+        calcMode="spline"
+        keySplines="0.35 0 0.15 1;0 0 1 1;0.35 0 0.15 1;0 0 1 1;0.35 0 0.15 1;0 0 1 1"/>
+    </rect>
   </g>
 
-  <g opacity="0">
-    <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3333;0.3611;0.6667;0.6944;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/>
-    <animateTransform attributeName="transform" type="translate" dur="18s" repeatCount="indefinite" values="0 8;0 8;0 0;0 0;0 -8;0 -8" keyTimes="0;0.3333;0.3611;0.6667;0.6944;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/>
-    <text class="t" x="410" y="49" text-anchor="middle">Pipelines that turn raw data into <tspan class="a">answers</tspan></text>
-  </g>
-
-  <g opacity="0">
-    <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.6667;0.6944;0.9722;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/>
-    <animateTransform attributeName="transform" type="translate" dur="18s" repeatCount="indefinite" values="0 8;0 8;0 0;0 0;0 -8" keyTimes="0;0.6667;0.6944;0.9722;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/>
-    <text class="t" x="410" y="49" text-anchor="middle">Deploys that <tspan class="a">run themselves</tspan></text>
-  </g>
-
-  <rect x="300" y="69.5" width="220" height="1" fill="url(#hair)" opacity="0">
-    <animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0.9;0.9;0" keyTimes="0;0.12;0.86;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
-    <animate attributeName="width" dur="6s" repeatCount="indefinite" values="0;220;220;0" keyTimes="0;0.12;0.86;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
-    <animate attributeName="x" dur="6s" repeatCount="indefinite" values="410;300;300;410" keyTimes="0;0.12;0.86;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
-  </rect>
+  <rect x="0.5" y="0.5" width="819" height="107" rx="17.5" fill="none" stroke="#5A4D1E"/>
 </svg>
