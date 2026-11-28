@@ -38,15 +38,15 @@
 
 <br />
 
-<img align="right" width="200" src="assets/avatar.png" alt="ap_square" />
-
 ## About
 
-Most of what I build starts as something that annoyed me — a form with thirty fields, a lost-and-found board nobody checks — and ends as something a real person can actually use.
+<sub><b>FULL-STACK WEB APPS</b> &nbsp;·&nbsp; REACT + NODE / FLASK &nbsp;·&nbsp; POSTGRES &nbsp;·&nbsp; DOCKER &amp; CI/CD</sub>
 
-I work across the front end, the cloud and the data layer because they are the same problem seen from three angles. A React component, a containerised deploy and a well-modelled Postgres table all fail for the same reasons, and knowing all three makes me better at each one.
+Most of what I build starts as something that annoyed me — a form with thirty fields, a lost-and-found board nobody checks — and ends as a web app a real person can actually use.
 
-<br clear="right" />
+I build those end to end. React and Vite on the front, Node or Flask behind it, a Postgres schema that holds up, containerised and shipped on a pipeline that runs itself. Not a front-end dev who also pokes at the backend — the whole thing is the job.
+
+Front end, cloud and the data layer are the same problem seen from three angles. A React component, a containerised deploy and a well-modelled Postgres table all fail for the same reasons, and knowing all three makes me better at each one.
 
 ---
 
