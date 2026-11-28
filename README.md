@@ -1,6 +1,4 @@
-<p align="left">
-  <img src="assets/header.jpg" alt="I build to see what's possible. I share what I learn along the way." width="100%" />
-</p>
+
 
 <img src="assets/avatar.png" alt="" width="108" align="left" hspace="18" vspace="2" />
 
