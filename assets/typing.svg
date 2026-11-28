@@ -1,84 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="108" viewBox="0 0 820 108" role="img" aria-label="React front ends that stay maintainable; pipelines that turn raw data into answers; deploys that run themselves">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="124" viewBox="0 0 820 124" role="img" aria-label="React front ends that stay maintainable; pipelines that turn raw data into answers; deploys that run themselves">
   <defs>
     <linearGradient id="wall" x1="0" y1="0" x2="0.3" y2="1">
       <stop offset="0" stop-color="#312B14"/>
       <stop offset="1" stop-color="#171408"/>
     </linearGradient>
 
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#fff"/>
-      <stop offset="0.80" stop-color="#fff"/>
-      <stop offset="1" stop-color="#000"/>
-    </linearGradient>
-
     <linearGradient id="shaft" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#FFE0A8" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#FFE0A8" stop-opacity="0.20"/>
+      <stop offset="0.5" stop-color="#FFE0A8" stop-opacity="0.16"/>
       <stop offset="1" stop-color="#FFE0A8" stop-opacity="0"/>
     </linearGradient>
 
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7A6530" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7A6530" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#7A6530" stop-opacity="0"/>
+    </linearGradient>
+
     <filter id="glowSoft" x="-70%" y="-70%" width="240%" height="240%">
-      <feGaussianBlur stdDeviation="14"/>
+      <feGaussianBlur stdDeviation="16"/>
     </filter>
 
-    <clipPath id="frame"><rect width="820" height="108" rx="18"/></clipPath>
-
-    <mask id="m0">
-      <rect x="40" y="0" width="0" height="108" fill="url(#edge)">
-        <animate attributeName="width" dur="18s" repeatCount="indefinite"
-          values="0;880;880;0;0" keyTimes="0;0.083;0.278;0.322;1"
-          calcMode="spline" keySplines="0.35 0 0.15 1;0 0 1 1;0.6 0 0.3 1;0 0 1 1"/>
-      </rect>
-    </mask>
-    <mask id="m1">
-      <rect x="40" y="0" width="0" height="108" fill="url(#edge)">
-        <animate attributeName="width" dur="18s" repeatCount="indefinite"
-          values="0;0;880;880;0;0" keyTimes="0;0.333;0.416;0.611;0.655;1"
-          calcMode="spline" keySplines="0 0 1 1;0.35 0 0.15 1;0 0 1 1;0.6 0 0.3 1;0 0 1 1"/>
-      </rect>
-    </mask>
-    <mask id="m2">
-      <rect x="40" y="0" width="0" height="108" fill="url(#edge)">
-        <animate attributeName="width" dur="18s" repeatCount="indefinite"
-          values="0;0;880;880;0;0" keyTimes="0;0.666;0.749;0.944;0.988;1"
-          calcMode="spline" keySplines="0 0 1 1;0.35 0 0.15 1;0 0 1 1;0.6 0 0.3 1;0 0 1 1"/>
-      </rect>
-    </mask>
+    <clipPath id="frame"><rect width="820" height="124" rx="18"/></clipPath>
   </defs>
 
   <style>
     .t { font-family: "Segoe UI", Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
-         font-size: 21px; letter-spacing: 0.2px; fill: #F7EEDA; }
+         font-size: 15.5px; fill: #F7EEDA; }
   </style>
 
   <g clip-path="url(#frame)">
-    <rect width="820" height="108" fill="url(#wall)"/>
+    <rect width="820" height="124" fill="url(#wall)"/>
 
-    <g filter="url(#glowSoft)" fill="#F0C98A" opacity="0.13">
-      <ellipse cx="170" cy="16" rx="130" ry="26"/>
-      <ellipse cx="660" cy="104" rx="170" ry="30"/>
-      <animateTransform attributeName="transform" type="translate" dur="28s"
-        repeatCount="indefinite" values="0 0;30 -6;0 0" calcMode="spline"
+    <g filter="url(#glowSoft)" fill="#F0C98A" opacity="0.15">
+      <ellipse cx="180" cy="8" rx="150" ry="30"/>
+      <ellipse cx="650" cy="122" rx="190" ry="34"/>
+      <animateTransform attributeName="transform" type="translate" dur="30s"
+        repeatCount="indefinite" values="0 0;34 -7;0 0" calcMode="spline"
         keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
     </g>
 
-    <g mask="url(#m0)"><text class="t" x="46" y="62">React front ends that stay maintainable</text></g>
-    <g mask="url(#m1)"><text class="t" x="46" y="62">pipelines that turn raw data into answers</text></g>
-    <g mask="url(#m2)"><text class="t" x="46" y="62">deploys that run themselves</text></g>
-
-    <rect x="-300" y="0" width="300" height="108" fill="url(#shaft)">
-      <animate attributeName="x" dur="18s" repeatCount="indefinite"
-        values="-300;820;-300;820;-300;820" keyTimes="0;0.111;0.333;0.444;0.666;0.777"/>
+    <rect x="-420" y="0" width="420" height="124" fill="url(#shaft)">
+      <animate attributeName="x" dur="22s" repeatCount="indefinite"
+        values="-420;820;820" keyTimes="0;0.72;1"/>
     </rect>
 
-    <rect x="46" y="84" width="728" height="1" fill="#7A6530" opacity="0.6"/>
-    <rect x="46" y="83.5" width="96" height="2" rx="1" fill="#F0C98A" opacity="0.85">
-      <animate attributeName="x" dur="18s" repeatCount="indefinite"
-        values="46;678;46;678;46;678;46" keyTimes="0;0.166;0.333;0.5;0.666;0.833;1"
-        calcMode="spline"
-        keySplines="0.35 0 0.15 1;0 0 1 1;0.35 0 0.15 1;0 0 1 1;0.35 0 0.15 1;0 0 1 1"/>
+    <g stroke="#7A6530" stroke-width="1" opacity="0.4">
+      <line x1="284.5" y1="40" x2="284.5" y2="96"/>
+      <line x1="535.5" y1="40" x2="535.5" y2="96"/>
+    </g>
+
+    <g fill="#F0C98A">
+      <rect x="151" y="44" width="16" height="2" rx="1" opacity="0.4">
+        <animate attributeName="opacity" dur="9s" repeatCount="indefinite"
+          values="0.4;1;1;0.4;0.4" keyTimes="0;0.02;0.31;0.35;1"/>
+      </rect>
+      <rect x="402" y="44" width="16" height="2" rx="1" opacity="0.4">
+        <animate attributeName="opacity" dur="9s" repeatCount="indefinite"
+          values="0.4;0.4;1;1;0.4;0.4" keyTimes="0;0.33;0.35;0.64;0.68;1"/>
+      </rect>
+      <rect x="653" y="44" width="16" height="2" rx="1" opacity="0.4">
+        <animate attributeName="opacity" dur="9s" repeatCount="indefinite"
+          values="0.4;0.4;1;1;0.4" keyTimes="0;0.66;0.68;0.97;1"/>
+      </rect>
+    </g>
+
+    <g class="t" text-anchor="middle">
+      <g opacity="0.84">
+        <animate attributeName="opacity" dur="9s" repeatCount="indefinite"
+          values="0.84;1;1;0.84;0.84" keyTimes="0;0.02;0.31;0.35;1"/>
+        <text x="159" y="74">React front ends</text>
+        <text x="159" y="95">that stay maintainable</text>
+      </g>
+      <g opacity="0.84">
+        <animate attributeName="opacity" dur="9s" repeatCount="indefinite"
+          values="0.84;0.84;1;1;0.84;0.84" keyTimes="0;0.33;0.35;0.64;0.68;1"/>
+        <text x="410" y="74">pipelines that turn raw</text>
+        <text x="410" y="95">data into answers</text>
+      </g>
+      <g opacity="0.84">
+        <animate attributeName="opacity" dur="9s" repeatCount="indefinite"
+          values="0.84;0.84;1;1;0.84" keyTimes="0;0.66;0.68;0.97;1"/>
+        <text x="661" y="74">deploys that</text>
+        <text x="661" y="95">run themselves</text>
+      </g>
+    </g>
+
+    <rect x="34" y="112" width="752" height="1" fill="url(#rule)" opacity="0.7"/>
+    <rect x="34" y="111.5" width="110" height="2" rx="1" fill="#F0C98A" opacity="0.8">
+      <animate attributeName="x" dur="9s" repeatCount="indefinite"
+        values="34;285;536;536" keyTimes="0;0.333;0.666;1"
+        calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1"/>
     </rect>
   </g>
 
-  <rect x="0.5" y="0.5" width="819" height="107" rx="17.5" fill="none" stroke="#5A4D1E"/>
+  <rect x="0.5" y="0.5" width="819" height="123" rx="17.5" fill="none" stroke="#5A4D1E"/>
 </svg>
