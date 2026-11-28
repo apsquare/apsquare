@@ -1,60 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150" role="img" aria-label="The path data takes: React to Node or Flask to Airflow and dbt to Postgres">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-label="The path data takes: React to Node or Flask to Airflow and dbt to Postgres">
   <defs>
-        <linearGradient id="rail" gradientUnits="userSpaceOnUse" x1="80" y1="84" x2="800" y2="84">
-      <stop offset="0" stop-color="#232D38"/>
-      <stop offset="0.5" stop-color="#4A5766"/>
-      <stop offset="1" stop-color="#232D38"/>
+    <linearGradient id="wall2" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#312B14"/>
+      <stop offset="1" stop-color="#171408"/>
     </linearGradient>
-    <filter id="glow" x="-300%" y="-300%" width="700%" height="700%">
-      <feGaussianBlur stdDeviation="3.5" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+
+    <linearGradient id="light" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#C98F3C" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#E8BC78" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#FFEFCE" stop-opacity="0.70"/>
+    </linearGradient>
+
+    <filter id="soften" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="7"/>
     </filter>
+
+    <clipPath id="a0"><path d="M62 152 L62 96 A78 56 0 0 1 218 96 L218 152 Z"/></clipPath>
+    <clipPath id="a1"><path d="M275 152 L275 96 A78 56 0 0 1 431 96 L431 152 Z"/></clipPath>
+    <clipPath id="a2"><path d="M488 152 L488 96 A78 56 0 0 1 644 96 L644 152 Z"/></clipPath>
+    <clipPath id="a3"><path d="M701 152 L701 96 A78 56 0 0 1 857 96 L857 152 Z"/></clipPath>
+    <clipPath id="frame2"><rect width="880" height="200" rx="18"/></clipPath>
   </defs>
+
   <style>
-    .lbl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 10.5px; letter-spacing: 3px; fill: #7A8593; }
-    .cap { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 9.5px; letter-spacing: 4px; fill: #4A535E; }
+    .cap { font-family: "Segoe UI", Inter, -apple-system, Helvetica, Arial, sans-serif;
+           font-size: 10.5px; letter-spacing: 4.5px; fill: #B08A4A; }
+    .lbl { font-family: "Segoe UI", Inter, -apple-system, Helvetica, Arial, sans-serif;
+           font-size: 11.5px; letter-spacing: 2.6px; fill: #F7EEDA; }
   </style>
 
-  <rect width="880" height="150" rx="14" fill="#0D1218"/>
-  <rect x="0.5" y="0.5" width="879" height="149" rx="13.5" fill="none" stroke="#1B232C"/>
+  <g clip-path="url(#frame2)">
+    <rect width="880" height="200" fill="url(#wall2)"/>
+    <text class="cap" x="40" y="34">THE PATH DATA TAKES</text>
 
-  <text class="cap" x="40" y="36">THE PATH DATA TAKES</text>
+    <g>
+      <animate attributeName="opacity" dur="8s" repeatCount="indefinite"
+        values="1;1;0" keyTimes="0;0.86;1"/>
 
-  <line x1="80" y1="84" x2="800" y2="84" stroke="url(#rail)" stroke-width="1.75"/>
+      <g clip-path="url(#a0)">
+        <rect x="62" y="40" width="156" height="112" fill="url(#light)" opacity="0">
+          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;1;1" keyTimes="0;0.125;1" calcMode="spline" keySplines="0.3 0 0.2 1;0 0 1 1"/>
+          <animate attributeName="y" dur="8s" repeatCount="indefinite" values="152;40;40" keyTimes="0;0.125;1" calcMode="spline" keySplines="0.3 0 0.2 1;0 0 1 1"/>
+          <animate attributeName="height" dur="8s" repeatCount="indefinite" values="0;112;112" keyTimes="0;0.125;1" calcMode="spline" keySplines="0.3 0 0.2 1;0 0 1 1"/>
+        </rect>
+      </g>
+      <g clip-path="url(#a1)">
+        <rect x="275" y="40" width="156" height="112" fill="url(#light)" opacity="0">
+          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.1625;0.2875;1" calcMode="spline" keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1"/>
+          <animate attributeName="y" dur="8s" repeatCount="indefinite" values="152;152;40;40" keyTimes="0;0.1625;0.2875;1" calcMode="spline" keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1"/>
+          <animate attributeName="height" dur="8s" repeatCount="indefinite" values="0;0;112;112" keyTimes="0;0.1625;0.2875;1" calcMode="spline" keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1"/>
+        </rect>
+      </g>
+      <g clip-path="url(#a2)">
+        <rect x="488" y="40" width="156" height="112" fill="url(#light)" opacity="0">
+          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.325;0.45;1" calcMode="spline" keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1"/>
+          <animate attributeName="y" dur="8s" repeatCount="indefinite" values="152;152;40;40" keyTimes="0;0.325;0.45;1" calcMode="spline" keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1"/>
+          <animate attributeName="height" dur="8s" repeatCount="indefinite" values="0;0;112;112" keyTimes="0;0.325;0.45;1" calcMode="spline" keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1"/>
+        </rect>
+      </g>
+      <g clip-path="url(#a3)">
+        <rect x="701" y="40" width="156" height="112" fill="url(#light)" opacity="0">
+          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.4875;0.6125;1" calcMode="spline" keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1"/>
+          <animate attributeName="y" dur="8s" repeatCount="indefinite" values="152;152;40;40" keyTimes="0;0.4875;0.6125;1" calcMode="spline" keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1"/>
+          <animate attributeName="height" dur="8s" repeatCount="indefinite" values="0;0;112;112" keyTimes="0;0.4875;0.6125;1" calcMode="spline" keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1"/>
+        </rect>
+      </g>
 
-  <circle cx="80" cy="84" r="4.5" fill="none" stroke="#E2B26E" stroke-width="1" opacity="0">
-    <animate attributeName="r" dur="8s" repeatCount="indefinite" values="4.5;4.5;20;20" keyTimes="0;0.02;0.18;1" calcMode="spline" keySplines="0 0 1 1;0.2 0 0.2 1;0 0 1 1"/>
-    <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0.55;0;0" keyTimes="0;0.03;0.18;1"/>
-  </circle>
-  <circle cx="320" cy="84" r="4.5" fill="none" stroke="#E2B26E" stroke-width="1" opacity="0">
-    <animate attributeName="r" dur="8s" repeatCount="indefinite" values="4.5;4.5;20;20" keyTimes="0;0.26;0.42;1" calcMode="spline" keySplines="0 0 1 1;0.2 0 0.2 1;0 0 1 1"/>
-    <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0.55;0;0" keyTimes="0;0.27;0.42;1"/>
-  </circle>
-  <circle cx="560" cy="84" r="4.5" fill="none" stroke="#E2B26E" stroke-width="1" opacity="0">
-    <animate attributeName="r" dur="8s" repeatCount="indefinite" values="4.5;4.5;20;20" keyTimes="0;0.54;0.70;1" calcMode="spline" keySplines="0 0 1 1;0.2 0 0.2 1;0 0 1 1"/>
-    <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0.55;0;0" keyTimes="0;0.55;0.70;1"/>
-  </circle>
-  <circle cx="800" cy="84" r="4.5" fill="none" stroke="#E2B26E" stroke-width="1" opacity="0">
-    <animate attributeName="r" dur="8s" repeatCount="indefinite" values="4.5;4.5;20;20" keyTimes="0;0.82;0.98;1" calcMode="spline" keySplines="0 0 1 1;0.2 0 0.2 1;0 0 1 1"/>
-    <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0.55;0;0" keyTimes="0;0.83;0.98;1"/>
-  </circle>
+      <g filter="url(#soften)" fill="#FFD89A">
+        <ellipse cx="140" cy="155" rx="74" ry="9" opacity="0">
+          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0.55;0.55" keyTimes="0;0.125;1"/>
+        </ellipse>
+        <ellipse cx="353" cy="155" rx="74" ry="9" opacity="0">
+          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;0.55;0.55" keyTimes="0;0.1625;0.2875;1"/>
+        </ellipse>
+        <ellipse cx="566" cy="155" rx="74" ry="9" opacity="0">
+          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;0.55;0.55" keyTimes="0;0.325;0.45;1"/>
+        </ellipse>
+        <ellipse cx="779" cy="155" rx="74" ry="9" opacity="0">
+          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;0.55;0.55" keyTimes="0;0.4875;0.6125;1"/>
+        </ellipse>
+      </g>
+    </g>
 
-  <circle cx="80"  cy="84" r="4.5" fill="#0D1218" stroke="#E2B26E" stroke-width="1.4"/>
-  <circle cx="320" cy="84" r="4.5" fill="#0D1218" stroke="#E2B26E" stroke-width="1.4"/>
-  <circle cx="560" cy="84" r="4.5" fill="#0D1218" stroke="#E2B26E" stroke-width="1.4"/>
-  <circle cx="800" cy="84" r="4.5" fill="#0D1218" stroke="#E2B26E" stroke-width="1.4"/>
+    <g stroke="#8A6437" stroke-width="1.1" opacity="0.6" fill="none">
+      <g clip-path="url(#a0)"><line x1="114" y1="40" x2="114" y2="152"/><line x1="166" y1="40" x2="166" y2="152"/><line x1="62" y1="112" x2="218" y2="112"/></g>
+      <g clip-path="url(#a1)"><line x1="327" y1="40" x2="327" y2="152"/><line x1="379" y1="40" x2="379" y2="152"/><line x1="275" y1="112" x2="431" y2="112"/></g>
+      <g clip-path="url(#a2)"><line x1="540" y1="40" x2="540" y2="152"/><line x1="592" y1="40" x2="592" y2="152"/><line x1="488" y1="112" x2="644" y2="112"/></g>
+      <g clip-path="url(#a3)"><line x1="753" y1="40" x2="753" y2="152"/><line x1="805" y1="40" x2="805" y2="152"/><line x1="701" y1="112" x2="857" y2="112"/></g>
+    </g>
 
-  <circle cx="80" cy="84" r="3.2" fill="#E2B26E" filter="url(#glow)">
-    <animate attributeName="cx" dur="8s" begin="0s" repeatCount="indefinite" values="80;80;320;320;560;560;800;800" keyTimes="0;0.06;0.26;0.34;0.54;0.62;0.82;1" calcMode="spline" keySplines="0 0 1 1;0.45 0 0.15 1;0 0 1 1;0.45 0 0.15 1;0 0 1 1;0.45 0 0.15 1;0 0 1 1"/>
-    <animate attributeName="opacity" dur="8s" begin="0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.05;0.86;1"/>
-  </circle>
-  <circle cx="80" cy="84" r="3.2" fill="#E2B26E" filter="url(#glow)">
-    <animate attributeName="cx" dur="8s" begin="4s" repeatCount="indefinite" values="80;80;320;320;560;560;800;800" keyTimes="0;0.06;0.26;0.34;0.54;0.62;0.82;1" calcMode="spline" keySplines="0 0 1 1;0.45 0 0.15 1;0 0 1 1;0.45 0 0.15 1;0 0 1 1;0.45 0 0.15 1;0 0 1 1"/>
-    <animate attributeName="opacity" dur="8s" begin="4s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.05;0.86;1"/>
-  </circle>
+    <g fill="none" stroke="#A3792F" stroke-width="1.5">
+      <path d="M62 152 L62 96 A78 56 0 0 1 218 96 L218 152"/>
+      <path d="M275 152 L275 96 A78 56 0 0 1 431 96 L431 152"/>
+      <path d="M488 152 L488 96 A78 56 0 0 1 644 96 L644 152"/>
+      <path d="M701 152 L701 96 A78 56 0 0 1 857 96 L857 152"/>
+    </g>
 
-  <text class="lbl" x="80"  y="118" text-anchor="middle">REACT</text>
-  <text class="lbl" x="320" y="118" text-anchor="middle">NODE / FLASK</text>
-  <text class="lbl" x="560" y="118" text-anchor="middle">AIRFLOW · DBT</text>
-  <text class="lbl" x="800" y="118" text-anchor="middle">POSTGRES</text>
+    <line x1="40" y1="152.5" x2="857" y2="152.5" stroke="#7A6530" stroke-width="1.3" opacity="0.8"/>
+
+    <g class="lbl" text-anchor="middle">
+      <text x="140" y="180">REACT</text>
+      <text x="353" y="180">NODE &#183; FLASK</text>
+      <text x="566" y="180">AIRFLOW &#183; DBT</text>
+      <text x="779" y="180">POSTGRES</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="199" rx="17.5" fill="none" stroke="#5A4D1E"/>
 </svg>
