@@ -115,30 +115,6 @@ Raw delivery data is useless until someone models it. This pipeline lands it, cl
 
 <img src="https://img.shields.io/badge/THE%20PATH%20DATA%20TAKES-4F5C30?style=for-the-badge&labelColor=3A4327" alt="The path data takes" />
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{
-  'primaryColor':'#4F5C30','primaryTextColor':'#F5EFE2','primaryBorderColor':'#8A9A4B',
-  'lineColor':'#A8742C','secondaryColor':'#6E803C','tertiaryColor':'#8A5A33',
-  'clusterBkg':'#2E3320','clusterBorder':'#8A5A33','fontFamily':'ui-sans-serif, system-ui, sans-serif'
-}}}%%
-flowchart LR
-  U(["person"]) --> R["React · Vite<br/>Redux · Tailwind"]
-  R --> A["Node · Flask"]
-  A --> P[("PostgreSQL")]
-  P --> S["PySpark<br/>Airflow · dbt"]
-  S --> W[("Snowflake")]
-  W --> D["answers"]
-
-  subgraph BOX ["every box above runs inside"]
-    direction LR
-    DK["Docker"] --- TF["Terraform · AWS"] --- GA["GitHub Actions"]
-  end
-
-  style U fill:#8A5A33,stroke:#A8742C,color:#F5EFE2
-  style D fill:#E0742C,stroke:#C25A1E,color:#2E3320
-  style P fill:#6E803C,stroke:#8A9A4B,color:#F5EFE2
-  style W fill:#6E803C,stroke:#8A9A4B,color:#F5EFE2
-```
 
 <img src="https://img.shields.io/badge/STACK-4F5C30?style=for-the-badge&labelColor=3A4327" alt="Stack" />
 
